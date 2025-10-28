@@ -1,0 +1,230 @@
+*{
+    margin: 0px;
+    font-family: "Playfair Display", serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+    margin-top: 5px;
+}
+.logo{
+   width: 120px;
+}
+.listItem{
+    display: inline;
+    list-style: none;
+    margin: 0px 20px;
+    
+}
+.links{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+.links:hover{
+    text-decoration: underline;
+    color: red;
+}
+.homecontents{
+    margin: 18% 0px 0px 8%;
+}
+#username{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+#lname{
+    color: gold;
+}
+#userdetails{
+    font-size: 20px;
+    line-height: 1.2;
+}
+#download{
+    display: inline-block;
+     margin-top: 20px;
+     border: solid;
+     border-radius: 10px;
+     text-decoration: none;
+     background-color: black;
+     color: white;
+     padding: 10px;
+}
+.homeimages{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    bottom: 0px;
+    right: 30px;
+   
+}
+.group1
+{
+    position: absolute;
+    height: 75%;
+    bottom: 0%;
+    left: 50%;
+    transform: translatex(-50%);
+    transition: bottom 2s,left 1s;
+}
+.homeimages:hover #shape{
+    bottom: 70px;
+}
+.homeimages:hover #girl{
+    left: 40%;
+}
+#about{
+    margin: 15% 8% 0px 8%;
+}
+.sectionhead{
+    text-align: center;
+}
+.mainhead{
+    font-size: 30px;
+}
+.subhead{
+    font-size: 20px;
+    color: orange;
+}
+.aboutcontents{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 20px;
+    align-items: center;
+    font-weight: 600;
+}
+.aboutdetails{
+    font-size: 20px;
+    text-align: justify;
+}
+.informations{
+    margin-top: 1.3rem;
+}
+.infobox{
+    margin-bottom:  10px;
+}
+.infospan{
+    margin-left: 1.0rem;
+}
+#skills{
+    margin: 8% 8% 0px 8%;
+}
+.skillcontents{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 2rem;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+}
+.barhead .barpercent{
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+.basebar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+}
+.htmlbar{
+    width: 89%;
+    background-color: orange;
+}
+.cssbar{
+   width: 92%;
+   background-color: orange;
+}
+.jsbar{
+    width: 88%;
+background-color: orange;
+}
+.reactbar{
+    width: 84%;
+    background-color: orange;
+
+}
+#contact{
+    margin: 18px 8%;
+}
+.iconcollections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+}
+.icon:hover
+{
+    background-image: linear-gradient(to bottom right, white,yellow,orange,red);
+}
+.brands{
+    color: black;
+    font-size: 30px;
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 2s;
+}
+@keyframes rotate{
+  0%{
+    transform: rotate(30deg);
+  }
+  25%{
+    transform: rotate(-30deg);
+  }
+  50%{
+    transform: rotate(30deg);
+  }
+  100%{
+    transform: rotate(-30deg);
+  }
+  
+
+}
+footer{
+    margin-top: 8%;
+}
+#copyright{
+    text-align: center;
+    font-weight: 600;
+}
+.uparrow{
+    float: right;
+    margin:-40px 30px 30px 0px ;
+}
+html{
+    scroll-behavior: smooth;
+
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+    border-radius: 10px;
+}
